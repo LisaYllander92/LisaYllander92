@@ -42,12 +42,6 @@ I am a **Data Engineering student** at STI, currently building a solid foundatio
 
 *"I am a meticulously organized developer who believes that the bridge between raw data and business value is built with clean code and rigorous structure."*
 
-### 📂 Featured Projects
-*Since I'm currently in the middle of my studies, I'm constantly updating my repos with new learnings:*
-
-- **[FoodHub Data Platform](https://github.com/LisaYllander92/LAB2_Data_platform_FoodHub)**: A RESTful API built with FastAPI focusing on data integration and validation.
-- **[Data Visualization & BI](https://github.com/LisaYllander92/visualization-project-streamlit)**: Interactive dashboards and data-apps built with Power BI and Streamlit.
-
 ---
 
 ### 📫 Connect with me
